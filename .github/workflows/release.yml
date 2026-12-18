@@ -46,8 +46,9 @@ jobs:
         with:
           ref: ${{ env.TAG }}
           persist-credentials: false
-      - uses: jdx/mise-action@d5574b52816a478f9d4e6529a3f6ff17a8a36785 # v5.2.8
+      - uses: jdx/mise-action@409a78585f16b1cb5a75497118d8054c35839b01 # v5.6.2
         with:
+          version: 2026.12.11
           install_args: rust zig github:rust-cross/cargo-zigbuild
           cache: false
 
@@ -124,7 +125,7 @@ jobs:
 
       # Signs the archives and their digests with this workflow's identity, so
       # an installer can verify what it downloads instead of trusting a name.
-      - uses: jdx/packslip@e0340e0c1d10c90a434de2b90f3a1ba345923564 # v1.11.4
+      - uses: jdx/packslip@9c99dc0dc4b5607684826dfbb1ffbb1cb27f2041 # v1.12.1
         with:
           artifacts: dist/*.tar.gz
           bin: hcm

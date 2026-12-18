@@ -1,6 +1,8 @@
+min_version = "2026.12.11"
+
 [tools]
 zig = "0.15.2"
-jactionlint = "2.5.0"
+arbitre = "3.0.0"
 "aqua:nextest-rs/nextest/cargo-nextest" = "0.9.146"
 "github:rust-cross/cargo-zigbuild" = "0.24.1"
 
@@ -19,7 +21,7 @@ run = "cargo fmt --check"
 run = "cargo clippy --all-targets --locked -- -D warnings"
 
 [tasks.actionlint]
-run = "jactionlint"
+run = "arbitre"
 
 [tasks.test]
 run = "cargo nextest run --locked"

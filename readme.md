@@ -93,7 +93,7 @@ One catch: the IDs are from when you ran `apply`. If an agent started a new conv
 
 ```sh
 $ mise install
-$ mise run check   # fmt, clippy, jactionlint & tests
+$ mise run check   # fmt, clippy, arbitre & tests
 ```
 
 The tests start their own isolated `hc` core, so they never touch your terminals.
