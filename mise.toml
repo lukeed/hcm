@@ -2,7 +2,7 @@ min_version = "2026.12.11"
 
 [tools]
 zig = "0.15.2"
-arbitre = "3.0.0"
+arbitre = "3"
 "aqua:nextest-rs/nextest/cargo-nextest" = "0.9.146"
 "github:rust-cross/cargo-zigbuild" = "0.24.1"
 
